@@ -1,12 +1,6 @@
 
 ##DASHBOARD TECENDO FUTUROS - PILOTO
 
-# No topo do arquivo app.R, substitua as linhas de pasta/arquivo por apenas:
-df_raw <- read_csv("tecendo-futuros-respostas-2026-12-21.csv", show_col_types = FALSE)
-
-pacotes <- c("shiny", "bslib", "tidyverse", "plotly", "DT", "scales")
-novos <- pacotes[!(pacotes %in% installed.packages()[,"Package"])]
-if(length(novos)) install.packages(novos)
 
 library(shiny)
 library(bslib)
@@ -14,6 +8,10 @@ library(tidyverse)
 library(plotly)
 library(DT)
 library(scales)
+
+# No topo do arquivo app.R, substitua as linhas de pasta/arquivo por apenas:
+df_raw <- read_csv("tecendo-futuros-respostas-2026-12-21.csv", show_col_types = FALSE)
+
 
 # 2. Carregar e preparar o banco de dados
 arquivo <- file.path(pasta, "tecendo-futuros-respostas-2026-12-21.csv")
