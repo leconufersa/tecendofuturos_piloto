@@ -3895,12 +3895,6 @@
   "files": {
     "app.R": {
       "checksum": "c2a020e6cedf4d434979cdd7b466e335"
-    },
-    "desktop.ini": {
-      "checksum": "5e3a8b6872743729d0b773a72604d7a0"
-    },
-    "tecendo-futuros-respostas-2026-12-21.csv": {
-      "checksum": "f9cb9ceac2aee50c0b1c70a7815e402a"
     }
   },
   "users": null
