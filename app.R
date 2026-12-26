@@ -2,6 +2,7 @@
 ##DASHBOARD TECENDO FUTUROS - PILOTO
 
 
+# 1. Carregar pacotes necessários (o Posit Cloud detecta e instala automaticamente)
 library(shiny)
 library(bslib)
 library(tidyverse)
@@ -9,12 +10,8 @@ library(plotly)
 library(DT)
 library(scales)
 
-# No topo do arquivo app.R, substitua as linhas de pasta/arquivo por apenas:
-df_raw <- read_csv("tecendo-futuros-respostas-2026-12-21.csv", show_col_types = FALSE)
-
-
-# 2. Carregar e preparar o banco de dados
-arquivo <- file.path(pasta, "tecendo-futuros-respostas-2026-12-21.csv")
+# 2. Carregar o banco de dados diretamente da raiz do projeto
+arquivo <- "tecendo-futuros-respostas-2026-12-21.csv"
 df_raw <- read_csv(arquivo, show_col_types = FALSE)
 
 limpar_num <- function(x) as.numeric(ifelse(x %in% c("NS", "NR", "NA", ""), NA, x))
